@@ -81,7 +81,7 @@ n = int(input("Enter the number of rows: "))
 # num = 1
 # for i in range(1, n + 1):
 #     for j in range(n - i):
-#         print(" ", end=" ")
+#         print(" ", end=" ")  
 #     for j in range(i):
 #         print(num, end=" ")
 #         num += 1
@@ -98,12 +98,58 @@ n = int(input("Enter the number of rows: "))
 #     print()
 
 # 6
-num = n * (n + 1) // 2  # 10
-for i in range(1, n + 1):
-    # Print leading spaces
-    print("  " * (n - i), end="")
-    start = num - i + 1
-    for j in range(i):
-        print(start + j, end=" ")
-    print()
-    num -= i
+# num = n * (n + 1) // 2  # 10
+# for i in range(1, n + 1):
+#     # Print leading spaces
+#     print("  " * (n - i), end="")
+#     start = num - i + 1
+#     for j in range(i):
+#         print(start + j, end=" ")
+#     print()
+#     num -= i
+     
+# for i in range(1,n+1):
+#     for j in range(n-i):
+#         print(" ", end=" ")
+#     for j in range(i):
+#         print(i,end=" ")
+#     print()
+
+# for i in range(1, n + 1):
+#     print("  " * (n - i), end="")
+#     for j in range(i):
+#         print((i * (i + 1) // 2) - j, end=" ")
+        
+#     print()
+# num = 1
+# for i in range(1, n + 1):
+#     print("  " * (n - i), end="")
+#     start = num + i - 1
+#     for j in range(i):
+#         print(start - j, end=" ")
+#     num += i
+#     print()
+
+
+# num = 10 
+# for i in range(1,n + 1):
+#     print(" " * (n - i), end="")
+#     a = num
+#     for j in range(i):
+#       print(a, end=" ")
+#       a = a+1
+#     num = num - (i+1)
+
+# num = 10
+# for i in range(1, n + 1):
+#     print("  " * (n - i), end="")
+#     a = num
+#     for j in range(i):
+#         print(a, end=" ")
+#         a = a + 1
+#     num = num - (i + 1)
+    
+    # print()
+for i in range(10,50):
+    if(i%2==0):
+        print(i)
