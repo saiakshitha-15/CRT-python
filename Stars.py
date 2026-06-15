@@ -140,16 +140,16 @@ n = int(input("Enter the number of rows: "))
 #       a = a+1
 #     num = num - (i+1)
 
-# num = 10
-# for i in range(1, n + 1):
-#     print("  " * (n - i), end="")
-#     a = num
-#     for j in range(i):
-#         print(a, end=" ")
-#         a = a + 1
-#     num = num - (i + 1)
+num = 10
+for i in range(1, n + 1):
+    print("  " * (n - i), end="")
+    a = num
+    for j in range(i):
+        print(a, end=" ")
+        a = a + 1
+    num = num - (i + 1)
     
-    # print()
+    print()
 for i in range(10,50):
     if(i%2==0):
         print(i)
